@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract Flutter project
         run: |
-          unzip -o noor_e_hidayat_flutter_starter.zip -d app
+          unzip -o "noor_e_hidayat_flutter_starter(1).zip" -d app
 
       - name: Setup Java
         uses: actions/setup-java@v4
